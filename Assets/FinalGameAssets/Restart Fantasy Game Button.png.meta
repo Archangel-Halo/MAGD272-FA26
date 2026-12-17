@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: e0a50b0623b5f7c4d8ccc947996f960b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2046389986035878383
+    second: Restart Fantasy Game Button_0
+  - first:
+      213: 6465924836119458663
+    second: Restart Fantasy Game Button_1
+  - first:
+      213: 8177296573686758427
+    second: Restart Fantasy Game Button_2
+  - first:
+      213: 7668631732281244539
+    second: Restart Fantasy Game Button_3
+  - first:
+      213: 1470886632600742419
+    second: Restart Fantasy Game Button_4
+  - first:
+      213: 7841429352982614877
+    second: Restart Fantasy Game Button_5
+  - first:
+      213: -7528947463928403988
+    second: Restart Fantasy Game Button_6
+  - first:
+      213: 8755179197954472221
+    second: Restart Fantasy Game Button_7
+  - first:
+      213: 7057758771358544209
+    second: Restart Fantasy Game Button_8
+  - first:
+      213: 5735681663995524276
+    second: Restart Fantasy Game Button_9
+  - first:
+      213: 355290540928847014
+    second: Restart Fantasy Game Button_10
+  - first:
+      213: -5263923911957985164
+    second: Restart Fantasy Game Button_11
+  - first:
+      213: -7984332089441154180
+    second: Restart Fantasy Game Button_12
+  - first:
+      213: 8182147233056405388
+    second: Restart Fantasy Game Button_13
+  - first:
+      213: -2954862485567331193
+    second: Restart Fantasy Game Button_14
+  - first:
+      213: 9162628130136055934
+    second: Restart Fantasy Game Button_15
+  - first:
+      213: -5735845024077549980
+    second: Restart Fantasy Game Button_16
+  - first:
+      213: -6453820501516689074
+    second: Restart Fantasy Game Button_17
+  - first:
+      213: -8955648035732931020
+    second: Restart Fantasy Game Button_18
+  - first:
+      213: 3589299758698434981
+    second: Restart Fantasy Game Button_19
+  - first:
+      213: -6754318478972353829
+    second: Restart Fantasy Game Button_20
+  - first:
+      213: 2213411800978607116
+    second: Restart Fantasy Game Button_21
+  - first:
+      213: -3817606129265627577
+    second: Restart Fantasy Game Button_22
+  - first:
+      213: -2638997160621969927
+    second: Restart Fantasy Game Button_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_0
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 625
+        width: 36
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9c59d99dc366c10800000000000000
+      internalID: 2046389986035878383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_1
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 699
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763b64961649bb950800000000000000
+      internalID: 6465924836119458663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_2
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 673
+        width: 55
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c3e9998e79b7170800000000000000
+      internalID: 8177296573686758427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 2141
+        height: 654
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b79eb2ee37c6a60800000000000000
+      internalID: 7668631732281244539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_4
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 651
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31aa9096993a96410800000000000000
+      internalID: 1470886632600742419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_5
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 667
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5399db637a52dc60800000000000000
+      internalID: 7841429352982614877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_6
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 673
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce728ffeb2ec38790800000000000000
+      internalID: -7528947463928403988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_7
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 663
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1937f6f715a08970800000000000000
+      internalID: 8755179197954472221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_8
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 661
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151393d753232f160800000000000000
+      internalID: 7057758771358544209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_9
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 652
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4bc2f951c399f40800000000000000
+      internalID: 5735681663995524276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_10
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 653
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acce145dde3ee400800000000000000
+      internalID: 355290540928847014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_11
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 656
+        width: 57
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4784f0f6719c2f6b0800000000000000
+      internalID: -5263923911957985164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_12
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 642
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b8b187444f13190800000000000000
+      internalID: -7984332089441154180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_13
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 661
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87b54ebe83dc8170800000000000000
+      internalID: 8182147233056405388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_14
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 659
+        width: 88
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784a1a399383ef6d0800000000000000
+      internalID: -2954862485567331193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_15
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 655
+        width: 59
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70e2c91db1382f70800000000000000
+      internalID: 9162628130136055934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_16
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 640
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e6a25275f2660b0800000000000000
+      internalID: -5735845024077549980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_17
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 661
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41e6fa927c6f66a0800000000000000
+      internalID: -6453820501516689074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_18
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 640
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43eb6b08f8527b380800000000000000
+      internalID: -8955648035732931020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_19
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 651
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a19d951d11cfc130800000000000000
+      internalID: 3589299758698434981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_20
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 651
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd20ff81127d342a0800000000000000
+      internalID: -6754318478972353829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_21
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 636
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cccfa4e4e97be10800000000000000
+      internalID: 2213411800978607116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_22
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 634
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ea4c4b373250bc0800000000000000
+      internalID: -3817606129265627577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Restart Fantasy Game Button_23
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 85
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdecdd7016606bd0800000000000000
+      internalID: -2638997160621969927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Restart Fantasy Game Button_0: 2046389986035878383
+      Restart Fantasy Game Button_1: 6465924836119458663
+      Restart Fantasy Game Button_10: 355290540928847014
+      Restart Fantasy Game Button_11: -5263923911957985164
+      Restart Fantasy Game Button_12: -7984332089441154180
+      Restart Fantasy Game Button_13: 8182147233056405388
+      Restart Fantasy Game Button_14: -2954862485567331193
+      Restart Fantasy Game Button_15: 9162628130136055934
+      Restart Fantasy Game Button_16: -5735845024077549980
+      Restart Fantasy Game Button_17: -6453820501516689074
+      Restart Fantasy Game Button_18: -8955648035732931020
+      Restart Fantasy Game Button_19: 3589299758698434981
+      Restart Fantasy Game Button_2: 8177296573686758427
+      Restart Fantasy Game Button_20: -6754318478972353829
+      Restart Fantasy Game Button_21: 2213411800978607116
+      Restart Fantasy Game Button_22: -3817606129265627577
+      Restart Fantasy Game Button_23: -2638997160621969927
+      Restart Fantasy Game Button_3: 7668631732281244539
+      Restart Fantasy Game Button_4: 1470886632600742419
+      Restart Fantasy Game Button_5: 7841429352982614877
+      Restart Fantasy Game Button_6: -7528947463928403988
+      Restart Fantasy Game Button_7: 8755179197954472221
+      Restart Fantasy Game Button_8: 7057758771358544209
+      Restart Fantasy Game Button_9: 5735681663995524276
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
