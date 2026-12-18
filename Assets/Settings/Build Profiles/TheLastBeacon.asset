@@ -31,6 +31,9 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/TLBLevel1.unity
     m_guid: 0c83034bf96bc9b4c93e26dfe3c3bd03
+  - m_enabled: 1
+    m_path: Assets/TLBLevel2.unity
+    m_guid: 6821374491536f94984de8e8715fbc19
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
